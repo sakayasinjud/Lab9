@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Sakayasin Movie Website</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Bootstrap Icons -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+<style>
+    
+
+.banner{
+height:400px;
+background-image:url("https://png.pngtree.com/thumb_back/fh260/background/20230611/pngtree-halloween-ghost-wallpaper-4k-5k-image_2927454.jpg");
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+color:rgb(255, 8, 8);
+text-shadow:2px 2px 5px rgb(255, 255, 255);
+}
+
+.banner h1{
+font-size:40px;
+font-weight:bold;
+}
+.modal-content{
+background:#1c1c1c;
+color:white;
+}
+
+.modal-header{
+border-bottom:1px solid #444;
+}
+
+.modal-body{
+color:white;
+}
+
+.movie-card img{
+height:300px;
+object-fit:cover;
+}
+
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:30px;
+margin-top:40px;
+}
+
+.social i{
+font-size:28px;
+margin:10px;
+color:rgb(35, 3, 219);
+}
+
+.social i:hover{
+color:#000000;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+
+<div class="container">
+
+<a class="navbar-brand" href="#">
+<img src="https://www.spu.ac.th/wp-content/uploads/2024/12/new_logo_spu-2.png" width="80">
+</a>
+
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item dropdown">
+
+<a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+ภาพยนตร์
+</a>
+
+<ul class="dropdown-menu">
+
+<li><a class="dropdown-item" href="#">ทองสุก13</a></li>
+<li><a class="dropdown-item" href="#">ลัดดาแลนด์</a></li>
+<li><a class="dropdown-item" href="#">ธี่หยด</a></li>
+
+</ul>
+
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#about">เกี่ยวกับเรา</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#contactModal">
+ติดต่อเรา
+</a>
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</nav>
+
+
+<!-- Banner -->
+
+<div class="banner">
+<h1>สัมผัสโลกของภาพยนตร์สุดมันส์</h1>
+</div>
+
+
+<!-- Movie Cards -->
+
+<div class="container mt-5">
+
+<h2 class="text-center mb-4">ภาพยนตร์แนะนำ</h2>
+
+<div class="row g-4">
+
+<!-- Movie 1 -->
+
+<div class="col-md-4">
+<div class="card movie-card shadow">
+
+<img src="https://s.isanook.com/mv/0/ud/6/33387/tong1-ss.jpg" class="card-img-top">
+
+<div class="card-body text-center">
+
+<h5>ทองสุก13</h5>
+
+<button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#movie1">
+ดูรายละเอียด
+</button>
+
+</div>
+</div>
+</div>
+
+
+<!-- Movie 2 -->
+
+<div class="col-md-4">
+<div class="card movie-card shadow">
+
+<img src="https://img.kapook.com/image/Movie%203/Laddaland-post_1.jpg" class="card-img-top">
+
+<div class="card-body text-center">
+
+<h5>ลัดดาแลนด์</h5>
+
+<button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#movie2">
+ดูรายละเอียด
+</button>
+
+</div>
+</div>
+</div>
+
+
+<!-- Movie 3 -->
+
+<div class="col-md-4">
+<div class="card movie-card shadow">
+
+<img src="https://upload.wikimedia.org/wikipedia/th/8/88/%E0%B9%83%E0%B8%9A%E0%B8%9B%E0%B8%B4%E0%B8%94%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B8%A2%E0%B8%99%E0%B8%95%E0%B8%A3%E0%B9%8C_%E0%B8%98%E0%B8%B5%E0%B9%88%E0%B8%AB%E0%B8%A2%E0%B8%94.jpg" class="card-img-top">
+
+<div class="card-body text-center">
+
+<h5>ธี่หยด</h5>
+
+<button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#movie3">
+ดูรายละเอียด
+</button>
+
+</div>
+</div>
+</div>
+
+</div>
+</div>
+
+
+<!-- Modal Movie 1 -->
+
+<div class="modal fade" id="movie1">
+<div class="modal-dialog">
+<div class="modal-content">
+
+<div class="modal-header">
+<h5 class="modal-title">ทองสุก13</h5>
+<button class="btn-close" data-bs-dismiss="modal"></button>
+</div>
+
+<div class="modal-body">
+
+<img src="https://s.isanook.com/mv/0/ud/6/33387/tong1-ss.jpg" class="img-fluid mb-3">
+
+<p><b>ผู้กำกับ:</b>การกำกับของทวีวัฒน์ วันทา และเขียนบทโดยเอกสิทธิ์ ไทยรัตน์ </p>
+<p><b>นักแสดง:</b>ชินวุฒ อินทรคูสิน รับบท ทองสุก</p>
+
+<p>เนื้อเรื่องทั้งหมดดัดแปลงมาจาก “ศุกร์ 13 ฝันหวาน” ในกลุ่มเพื่อน ๆ มักจะมีใครคน ที่เป็นลูกไล่/ ตัวลง มักโดนแกล้งอยู่เสมอ และ “ทองสุก” (ชิน ชินวุฒ อินทรคูสิน) ก็เป็นตัวลงประจำกลุ่ม ด้วยความที่เป็นคนเนิร์ด จึงโดนรุมแกล้งอยู่เสมอตั้งแต่เด็ก ๆ ยังดีที่เขายังมี “น้ำ” (น้ำชา ชีรณัฐ ยูสานนท์) เป็นเพื่อนที่เห็นใจทองสุกมากที่สุด ทั้งสองเป็นเพื่อนจนเรียนมหาวิทยาลัยแต่เพราะความเนิร์ดของทองสุก ทำให้กลุ่มเพื่อนใหม่ไม่ว่าจะเป็น บอย (ฌอห์ณ จินดาโชติ), แจ๊ก (น๊อต อัครณัฐ อริยฤทธิ์วิกุล), บีม (กอล์ฟ ณัฐภัสสรา อดุลยาเมธาสิริ), ปุ้ย (ฐา กิตติ์ลภัส กรสุทธิ์ไรวรรณ) ที่ทนความเนิร์ดของทองสุกไม่ไหว แม้น้ำจะขอก็ตาม</p>
+
+</div>
+
+</div>
+</div>
+</div>
+
+
+<!-- Modal Movie 2 -->
+
+<div class="modal fade" id="movie2">
+<div class="modal-dialog">
+<div class="modal-content">
+
+<div class="modal-header">
+<h5 class="modal-title">ลัดดาแลนด์</h5>
+<button class="btn-close" data-bs-dismiss="modal"></button>
+</div>
+
+<div class="modal-body">
+
+<img src="https://img.kapook.com/image/Movie%203/Laddaland-post_1.jpg" class="img-fluid mb-3">
+
+<p><b>ผู้กำกับ:</b> กับและเขียนบทโดยโสภณ ศักดาพิศิษฏ์</p>
+<p><b>นักแสดง:</b> สหรัถ สังคปรีชา รับบท สุธีร์ (ธีร์) / ปิยธิดา วรมุสิก รับบท ป่าน /สุทัตตา อุดมศิลป์ รับบท แนน /อธิพิชญ์ ชุติวัฒน์ขจรชัย รับบท นัท /เดือนเต็ม สาลิตุล รับบท สำเนาว์ (แม่ของป่าน)</p>
+
+<p>ธีร์ ชายวัยกลางคน ไม่มีปัญญาซื้อบ้าน ได้เช่าอพาร์ตเมนต์เป็นที่อยู่ ทำให้เขารู้สึกผิดต่อทุกคนในครอบครัว คือ ป่าน ภรรยา, แนน ลูกสาววัยรุ่น และ นัท ลูกชายวัย 5 ขวบ ธีร์ คิดว่าตัวเองคงเป็นสามี เป็นพ่อ เป็นหัวหน้าครอบครัวที่ไม่เอาไหนหากไม่สามารถมีบ้านสักหลังไว้เป็นหลัก</p>
+
+</div>
+
+</div>
+</div>
+</div>
+
+
+<!-- Modal Movie 3 -->
+
+<div class="modal fade" id="movie3">
+<div class="modal-dialog">
+<div class="modal-content">
+
+<div class="modal-header">
+<h5 class="modal-title">ธี่หยด</h5>
+<button class="btn-close" data-bs-dismiss="modal"></button>
+</div>
+
+<div class="modal-body">
+
+<img src="https://upload.wikimedia.org/wikipedia/th/8/88/%E0%B9%83%E0%B8%9A%E0%B8%9B%E0%B8%B4%E0%B8%94%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B8%A2%E0%B8%99%E0%B8%95%E0%B8%A3%E0%B9%8C_%E0%B8%98%E0%B8%B5%E0%B9%88%E0%B8%AB%E0%B8%A2%E0%B8%94.jpg" class="img-fluid mb-3">
+
+<p><b>ผู้กำกับ:</b> กำกับโดย ทวีวัฒน์ วันทา</p>
+<p><b>นักแสดง:</b> ณเดชน์ คูกิมิยะ, เดนิส เจลีลชา คัปปุน, กาจบัณฑิต ใจดี, พีระกฤตย์ พชรบุณยเกียรติ, ณัฐชา นีน่า เจสซิกา พาโดวัน, พีรวิชญ์ อรรถชิตสถาพร, องอาจ เจียมเจริญพรกุล, อริศรา วงษ์ชาลี และ ปรเมศร์ น้อยอ่ำ</p>
+
+<p> เป็นภาพยนตร์ไทยแนวสยองขวัญเหนือธรรมชาติ ที่ออกฉายในปี พ.ศ. 2567 กำกับโดย ทวีวัฒน์ วันทา และนำแสดงโดย ณเดชน์ คูกิมิยะ, เดนิส เจลีลชา คัปปุน, กาจบัณฑิต ใจดี, พีระกฤตย์ พชรบุณยเกียรติ, ณัฐชา นีน่า เจสซิกา พาโดวัน, พีรวิชญ์ อรรถชิตสถาพร, องอาจ เจียมเจริญพรกุล, อริศรา วงษ์ชาลี และ ปรเมศร์ น้อยอ่ำ[3][4][5] เป็นภาคต่อจากธี่หยด เช่นเดียวกับภาคแรก ภาพยนตร์ถ่ายทำเพื่อเข้าฉายในระบบไอแมกซ์ทั้งระบบ ภาพยนตร์เรื่องนี้สร้างจากเหตุการณ์ที่เกิดขึ้นจริงใน อำเภอด่านมะขามเตี้ย จังหวัดกาญจนบุรี ในปี พ.ศ. 2515 และเสริมแต่งเรื่องราวเพื่ออรรถรสในรูปแบบของภาพยนตร์ชุดผีอมตะ ของ แซม เรย์มี ที่เป็นแรงบันดาลใจของทวีวัฒน์ เมื่อภาคแรก</p>
+
+</div>
+
+</div>
+</div>
+</div>
+
+
+<!-- ABOUT -->
+
+<div class="container mt-5" id="about">
+
+<h2 class="text-center mb-3">เกี่ยวกับเรา</h2>
+
+<p class="text-center">
+
+เว็บไซต์นี้ถูกสร้างขึ้นเพื่อการนำเสนอภาพยนต์
+
+</p>
+
+</div>
+
+
+<!-- Contact Modal -->
+
+<div class="modal fade" id="contactModal">
+
+<div class="modal-dialog">
+
+<div class="modal-content">
+
+<div class="modal-header">
+
+<h5 class="modal-title">ติดต่อเรา</h5>
+
+<button class="btn-close" data-bs-dismiss="modal"></button>
+
+</div>
+
+<div class="modal-body">
+
+<form>
+
+<div class="mb-3">
+<label class="form-label">ชื่อ - นามสกุล</label>
+<input type="text" class="form-control">
+</div>
+
+<div class="mb-3">
+<label class="form-label">อีเมล</label>
+<input type="email" class="form-control">
+</div>
+
+<div class="mb-3">
+<label class="form-label">ข้อความ</label>
+<textarea class="form-control" rows="4"></textarea>
+</div>
+
+<button class="btn btn-primary w-100">ส่งข้อมูล</button>
+
+</form>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- Footer -->
+
+<footer>
+
+<div class="social">
+
+<a href="https://facebook.com"><i class="bi bi-facebook"></i></a>
+<a href="https://instagram.com"><i class="bi bi-instagram"></i></a>
+<a href="https://line.me"><i class="bi bi-line"></i></a>
+
+</div>
+
+<p>© 2025 Movie By 68079409</p>
+
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
